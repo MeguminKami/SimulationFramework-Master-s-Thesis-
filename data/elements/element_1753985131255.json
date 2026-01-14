@@ -1,0 +1,11 @@
+{
+    "name": "Cobot Output Buffer",
+    "element_class": "Conveyor",
+    "image_filename": "conveyor.png",
+    "io": "1|1",
+    "capacity": 10,
+    "process_time_mu": 0.0,
+    "process_time_sigma": 0.0,
+    "loading_time_mu": 0.0,
+    "loading_time_sigma": 0.0
+}

@@ -1,0 +1,77 @@
+{
+    "nodes": [
+        {
+            "type": "ElementSquare",
+            "id": 2,
+            "file_name": "element_1752681612851.json",
+            "pos": [
+                -544.3197278911564,
+                -215.12799193751573
+            ]
+        },
+        {
+            "type": "OperatorElement",
+            "id": 3,
+            "file_name": "element_1752681856679.json",
+            "pos": [
+                -556.5757117661881,
+                -389.2239858906526
+            ]
+        },
+        {
+            "type": "ElementSquare",
+            "id": 4,
+            "file_name": "element_1752681822038.json",
+            "pos": [
+                -254.1912320483748,
+                -235.46359284454525
+            ]
+        },
+        {
+            "type": "ElementSquare",
+            "id": 5,
+            "file_name": "element_1752679764849.json",
+            "pos": [
+                -738.9105568153187,
+                -210.52758881330308
+            ]
+        }
+    ],
+    "connections": [
+        {
+            "source_id": 2,
+            "target_id": 3,
+            "source_conn_index": 0,
+            "target_conn_index": 0,
+            "is_operator": true,
+            "input_quantity": 1
+        },
+        {
+            "source_id": 4,
+            "target_id": 3,
+            "source_conn_index": 0,
+            "target_conn_index": 0,
+            "is_operator": true,
+            "input_quantity": 1
+        },
+        {
+            "source_id": 5,
+            "target_id": 3,
+            "source_conn_index": 0,
+            "target_conn_index": 0,
+            "is_operator": true,
+            "input_quantity": 1
+        },
+        {
+            "source_id": 5,
+            "target_id": 2,
+            "source_conn_index": 0,
+            "target_conn_index": 0,
+            "is_operator": false,
+            "input_quantity": 1
+        }
+    ],
+    "scene": {
+        "current_id": 5
+    }
+}

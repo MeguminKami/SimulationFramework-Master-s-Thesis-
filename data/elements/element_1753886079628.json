@@ -1,0 +1,9 @@
+{
+    "name": "Final Test Ready Buffer L05B",
+    "element_class": "Buffer",
+    "image_filename": "encasing.png",
+    "io": "3|1",
+    "capacity": 3,
+    "loading_time_mu": 0.0,
+    "loading_time_sigma": 0.0
+}

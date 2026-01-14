@@ -1,0 +1,6 @@
+{
+    "name": "PCB",
+    "element_class": "Source",
+    "image_filename": "pcb.png",
+    "io": "0|1"
+}

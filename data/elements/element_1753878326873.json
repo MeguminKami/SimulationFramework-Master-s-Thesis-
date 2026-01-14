@@ -1,0 +1,18 @@
+{
+    "name": "Final Test Individual",
+    "element_class": "Process",
+    "image_filename": "machine1.png",
+    "io": "1|1",
+    "operation_mode": "automatic",
+    "operator_time": 0,
+    "process_time_mu": 21.0,
+    "process_time_sigma": 0.07,
+    "loading_time_mu": 2.8,
+    "loading_time_sigma": 0.5,
+    "error_rate": 0.0,
+    "mtbf": 0,
+    "mttr": 0,
+    "mtbm": 0,
+    "tslm": 0,
+    "mtm": 0
+}

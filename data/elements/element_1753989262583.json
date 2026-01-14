@@ -1,0 +1,9 @@
+{
+    "name": "Middle Buffer L05CV2",
+    "element_class": "Buffer",
+    "image_filename": "midbuf.png",
+    "io": "4|1",
+    "capacity": 100,
+    "loading_time_mu": 0.0,
+    "loading_time_sigma": 0.0
+}

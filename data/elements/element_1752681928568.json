@@ -1,0 +1,9 @@
+{
+    "name": "OP3",
+    "element_class": "Operator",
+    "image_filename": "operator3.png",
+    "io": "OP",
+    "skill_level": 5,
+    "fatigue_factor": 0.0,
+    "hourly_operation_cost": 10.25
+}

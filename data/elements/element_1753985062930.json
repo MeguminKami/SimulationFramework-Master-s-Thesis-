@@ -1,0 +1,18 @@
+{
+    "name": "Cobot (Sensitivity + Weld + Standby)",
+    "element_class": "Process",
+    "image_filename": "drone_frame.png",
+    "io": "1|1",
+    "operation_mode": "automatic",
+    "operator_time": 0,
+    "process_time_mu": 12.4,
+    "process_time_sigma": 0.82,
+    "loading_time_mu": 0.0,
+    "loading_time_sigma": 0.0,
+    "error_rate": 0.0,
+    "mtbf": 0,
+    "mttr": 0,
+    "mtbm": 0,
+    "tslm": 0,
+    "mtm": 0
+}

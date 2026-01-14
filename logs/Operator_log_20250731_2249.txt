@@ -1,0 +1,354 @@
+ID  |  NAME  |                  NODE                  |           TYPE           |  PROCESS_TIME  |   PIECE  
+42  |  OP1   |                  PCB                   |         Request          |      0.0       |  1.1.1.1 
+42  |  OP1   |           Stick a Label L05B           |         Release          |      0.0       |  1.1.1.1 
+42  |  OP1   |           Stick a Label L05B           |         Request          |      4.4       |  1.1.1.1 
+42  |  OP1   |           Stick a Label L05B           |     Hold in Process      |      4.4       |  1.1.1.1 
+42  |  OP1   |    Manual Component  Assembly L05B     |         Release          |      8.1       |  1.1.1.1 
+42  |  OP1   |    Manual Component  Assembly L05B     |         Request          |      8.1       |  1.1.1.1 
+42  |  OP1   |    Manual Component  Assembly L05B     |     Hold for Buffer      |      31.7      |  1.1.1.1 
+42  |  OP1   |         Workstation Space L05B         |         Release          |      31.7      |  1.1.1.1 
+42  |  OP1   |                  PCB                   |         Request          |      31.7      |  1.1.2.1 
+42  |  OP1   |           Stick a Label L05B           |         Release          |      31.7      |  1.1.2.1 
+43  |  OP2   |         Workstation Space L05B         |         Request          |      31.7      |  1.1.1.1 
+43  |  OP2   |         Workstation Space L05B         |     Hold in Process      |      31.7      |  1.1.1.1 
+43  |  OP2   |             Soldering L05B             |         Release          |      34.5      |  1.1.1.1 
+42  |  OP1   |           Stick a Label L05B           |         Request          |      35.5      |  1.1.2.1 
+42  |  OP1   |           Stick a Label L05B           |     Hold in Process      |      35.5      |  1.1.2.1 
+42  |  OP1   |    Manual Component  Assembly L05B     |         Release          |      39.6      |  1.1.2.1 
+42  |  OP1   |    Manual Component  Assembly L05B     |         Request          |      39.6      |  1.1.2.1 
+43  |  OP2   |             Soldering L05B             |         Request          |      48.3      |  1.1.1.1 
+43  |  OP2   |             Soldering L05B             |         Release          |      48.3      |  1.1.1.1 
+43  |  OP2   |  Cobot (Sensitivity + Weld + Standby)  |         Request          |      59.8      |  1.1.1.1 
+43  |  OP2   |  Cobot (Sensitivity + Weld + Standby)  |         Release          |      59.8      |  1.1.1.1 
+43  |  OP2   |          Cobot Output Buffer           |         Request          |      59.8      |  1.1.1.1 
+43  |  OP2   |           Rotate Switch L05B           |         Release          |      59.8      |  1.1.1.1 
+43  |  OP2   |           Rotate Switch L05B           |         Request          |      59.8      |  1.1.1.1 
+43  |  OP2   |           Rotate Switch L05B           |      Release b/Full      |      62.3      |  1.1.1.1 
+42  |  OP1   |    Manual Component  Assembly L05B     |     Hold for Buffer      |      66.4      |  1.1.2.1 
+42  |  OP1   |         Workstation Space L05B         |         Release          |      66.4      |  1.1.2.1 
+42  |  OP1   |                  PCB                   |         Request          |      66.4      |  1.1.3.1 
+42  |  OP1   |           Stick a Label L05B           |         Release          |      66.4      |  1.1.3.1 
+43  |  OP2   |         Workstation Space L05B         |         Request          |      66.4      |  1.1.2.1 
+43  |  OP2   |         Workstation Space L05B         |     Hold in Process      |      66.4      |  1.1.2.1 
+43  |  OP2   |             Soldering L05B             |         Release          |      69.4      |  1.1.2.1 
+42  |  OP1   |           Stick a Label L05B           |         Request          |      69.7      |  1.1.3.1 
+42  |  OP1   |           Stick a Label L05B           |     Hold in Process      |      69.7      |  1.1.3.1 
+42  |  OP1   |    Manual Component  Assembly L05B     |         Release          |      73.8      |  1.1.3.1 
+42  |  OP1   |    Manual Component  Assembly L05B     |         Request          |      73.8      |  1.1.3.1 
+43  |  OP2   |             Soldering L05B             |         Request          |      83.2      |  1.1.2.1 
+43  |  OP2   |             Soldering L05B             |         Release          |      83.2      |  1.1.2.1 
+43  |  OP2   |  Cobot (Sensitivity + Weld + Standby)  |         Request          |      96.2      |  1.1.2.1 
+43  |  OP2   |  Cobot (Sensitivity + Weld + Standby)  |         Release          |      96.2      |  1.1.2.1 
+42  |  OP1   |    Manual Component  Assembly L05B     |     Hold for Buffer      |      98.1      |  1.1.3.1 
+42  |  OP1   |         Workstation Space L05B         |         Release          |      98.1      |  1.1.3.1 
+42  |  OP1   |                  PCB                   |         Request          |      98.1      |  1.1.4.1 
+42  |  OP1   |           Stick a Label L05B           |         Release          |      98.1      |  1.1.4.1 
+43  |  OP2   |         Workstation Space L05B         |         Request          |      98.1      |  1.1.3.1 
+43  |  OP2   |         Workstation Space L05B         |     Hold in Process      |      98.1      |  1.1.3.1 
+43  |  OP2   |             Soldering L05B             |         Release          |     101.4      |  1.1.3.1 
+42  |  OP1   |           Stick a Label L05B           |         Request          |     101.9      |  1.1.4.1 
+42  |  OP1   |           Stick a Label L05B           |     Hold in Process      |     101.9      |  1.1.4.1 
+42  |  OP1   |    Manual Component  Assembly L05B     |         Release          |     106.5      |  1.1.4.1 
+42  |  OP1   |    Manual Component  Assembly L05B     |         Request          |     106.5      |  1.1.4.1 
+43  |  OP2   |             Soldering L05B             |         Request          |     115.2      |  1.1.3.1 
+43  |  OP2   |             Soldering L05B             |         Release          |     115.2      |  1.1.3.1 
+42  |  OP1   |    Manual Component  Assembly L05B     |     Hold for Buffer      |     125.2      |  1.1.4.1 
+42  |  OP1   |         Workstation Space L05B         |         Release          |     125.2      |  1.1.4.1 
+42  |  OP1   |                  PCB                   |         Request          |     125.2      |  1.1.5.1 
+42  |  OP1   |           Stick a Label L05B           |         Release          |     125.2      |  1.1.5.1 
+43  |  OP2   |         Workstation Space L05B         |         Request          |     125.2      |  1.1.4.1 
+43  |  OP2   |         Workstation Space L05B         |     Hold in Process      |     125.2      |  1.1.4.1 
+43  |  OP2   |             Soldering L05B             |         Release          |     127.4      |  1.1.4.1 
+42  |  OP1   |           Stick a Label L05B           |         Request          |     128.3      |  1.1.5.1 
+42  |  OP1   |           Stick a Label L05B           |     Hold in Process      |     128.3      |  1.1.5.1 
+43  |  OP2   |  Cobot (Sensitivity + Weld + Standby)  |         Request          |     128.6      |  1.1.3.1 
+43  |  OP2   |  Cobot (Sensitivity + Weld + Standby)  |         Release          |     128.6      |  1.1.3.1 
+42  |  OP1   |    Manual Component  Assembly L05B     |         Release          |     133.3      |  1.1.5.1 
+42  |  OP1   |    Manual Component  Assembly L05B     |         Request          |     133.3      |  1.1.5.1 
+43  |  OP2   |             Soldering L05B             |         Request          |     141.2      |  1.1.4.1 
+43  |  OP2   |             Soldering L05B             |         Release          |     141.2      |  1.1.4.1 
+43  |  OP2   |  Cobot (Sensitivity + Weld + Standby)  |         Request          |     153.2      |  1.1.4.1 
+43  |  OP2   |  Cobot (Sensitivity + Weld + Standby)  |         Release          |     153.2      |  1.1.4.1 
+42  |  OP1   |    Manual Component  Assembly L05B     |     Hold for Buffer      |     154.2      |  1.1.5.1 
+42  |  OP1   |         Workstation Space L05B         |         Release          |     154.2      |  1.1.5.1 
+42  |  OP1   |                  PCB                   |         Request          |     154.2      |  1.1.6.1 
+42  |  OP1   |           Stick a Label L05B           |         Release          |     154.2      |  1.1.6.1 
+43  |  OP2   |         Workstation Space L05B         |         Request          |     154.2      |  1.1.5.1 
+43  |  OP2   |         Workstation Space L05B         |     Hold in Process      |     154.2      |  1.1.5.1 
+43  |  OP2   |             Soldering L05B             |         Release          |     157.0      |  1.1.5.1 
+42  |  OP1   |           Stick a Label L05B           |         Request          |     158.6      |  1.1.6.1 
+42  |  OP1   |           Stick a Label L05B           |     Hold in Process      |     158.6      |  1.1.6.1 
+42  |  OP1   |    Manual Component  Assembly L05B     |         Release          |     162.9      |  1.1.6.1 
+42  |  OP1   |    Manual Component  Assembly L05B     |         Request          |     162.9      |  1.1.6.1 
+43  |  OP2   |             Soldering L05B             |         Request          |     170.8      |  1.1.5.1 
+43  |  OP2   |             Soldering L05B             |         Release          |     170.8      |  1.1.5.1 
+43  |  OP2   |  Cobot (Sensitivity + Weld + Standby)  |         Request          |     183.9      |  1.1.5.1 
+43  |  OP2   |  Cobot (Sensitivity + Weld + Standby)  |         Release          |     183.9      |  1.1.5.1 
+42  |  OP1   |    Manual Component  Assembly L05B     |     Hold for Buffer      |     187.2      |  1.1.6.1 
+42  |  OP1   |         Workstation Space L05B         |         Release          |     187.2      |  1.1.6.1 
+42  |  OP1   |                  PCB                   |         Request          |     187.2      |  1.1.7.1 
+42  |  OP1   |           Stick a Label L05B           |         Release          |     187.2      |  1.1.7.1 
+43  |  OP2   |         Workstation Space L05B         |         Request          |     187.2      |  1.1.6.1 
+43  |  OP2   |         Workstation Space L05B         |     Hold in Process      |     187.2      |  1.1.6.1 
+42  |  OP1   |           Stick a Label L05B           |         Request          |     190.8      |  1.1.7.1 
+42  |  OP1   |           Stick a Label L05B           |     Hold in Process      |     190.8      |  1.1.7.1 
+43  |  OP2   |             Soldering L05B             |         Release          |     190.9      |  1.1.6.1 
+42  |  OP1   |    Manual Component  Assembly L05B     |         Release          |     195.4      |  1.1.7.1 
+42  |  OP1   |    Manual Component  Assembly L05B     |         Request          |     195.4      |  1.1.7.1 
+43  |  OP2   |             Soldering L05B             |         Request          |     204.7      |  1.1.6.1 
+43  |  OP2   |             Soldering L05B             |         Release          |     204.7      |  1.1.6.1 
+42  |  OP1   |    Manual Component  Assembly L05B     |     Hold for Buffer      |     214.8      |  1.1.7.1 
+42  |  OP1   |         Workstation Space L05B         |         Release          |     214.8      |  1.1.7.1 
+42  |  OP1   |                  PCB                   |         Request          |     214.8      |  1.1.8.1 
+42  |  OP1   |           Stick a Label L05B           |         Release          |     214.8      |  1.1.8.1 
+43  |  OP2   |         Workstation Space L05B         |         Request          |     214.8      |  1.1.7.1 
+43  |  OP2   |         Workstation Space L05B         |     Hold in Process      |     214.8      |  1.1.7.1 
+42  |  OP1   |           Stick a Label L05B           |         Request          |     218.2      |  1.1.8.1 
+42  |  OP1   |           Stick a Label L05B           |     Hold in Process      |     218.2      |  1.1.8.1 
+43  |  OP2   |             Soldering L05B             |         Release          |     218.2      |  1.1.7.1 
+43  |  OP2   |  Cobot (Sensitivity + Weld + Standby)  |         Request          |     218.2      |  1.1.6.1 
+43  |  OP2   |  Cobot (Sensitivity + Weld + Standby)  |         Release          |     218.2      |  1.1.6.1 
+42  |  OP1   |    Manual Component  Assembly L05B     |         Release          |     222.2      |  1.1.8.1 
+42  |  OP1   |    Manual Component  Assembly L05B     |         Request          |     222.2      |  1.1.8.1 
+43  |  OP2   |             Soldering L05B             |         Request          |     232.0      |  1.1.7.1 
+43  |  OP2   |             Soldering L05B             |         Release          |     232.0      |  1.1.7.1 
+42  |  OP1   |    Manual Component  Assembly L05B     |     Hold for Buffer      |     238.5      |  1.1.8.1 
+42  |  OP1   |         Workstation Space L05B         |         Release          |     238.5      |  1.1.8.1 
+42  |  OP1   |                  PCB                   |         Request          |     238.5      |  1.1.9.1 
+42  |  OP1   |           Stick a Label L05B           |         Release          |     238.5      |  1.1.9.1 
+43  |  OP2   |         Workstation Space L05B         |         Request          |     238.5      |  1.1.8.1 
+43  |  OP2   |         Workstation Space L05B         |     Hold in Process      |     238.5      |  1.1.8.1 
+42  |  OP1   |           Stick a Label L05B           |         Request          |     241.8      |  1.1.9.1 
+42  |  OP1   |           Stick a Label L05B           |     Hold in Process      |     241.8      |  1.1.9.1 
+43  |  OP2   |             Soldering L05B             |         Release          |     241.9      |  1.1.8.1 
+43  |  OP2   |  Cobot (Sensitivity + Weld + Standby)  |         Request          |     245.5      |  1.1.7.1 
+43  |  OP2   |  Cobot (Sensitivity + Weld + Standby)  |         Release          |     245.5      |  1.1.7.1 
+42  |  OP1   |    Manual Component  Assembly L05B     |         Release          |     245.8      |  1.1.9.1 
+42  |  OP1   |    Manual Component  Assembly L05B     |         Request          |     245.8      |  1.1.9.1 
+43  |  OP2   |             Soldering L05B             |         Request          |     255.7      |  1.1.8.1 
+43  |  OP2   |             Soldering L05B             |         Release          |     255.7      |  1.1.8.1 
+42  |  OP1   |    Manual Component  Assembly L05B     |     Hold for Buffer      |     264.9      |  1.1.9.1 
+42  |  OP1   |         Workstation Space L05B         |         Release          |     264.9      |  1.1.9.1 
+42  |  OP1   |                  PCB                   |         Request          |     264.9      |  1.1.10.1
+42  |  OP1   |           Stick a Label L05B           |         Release          |     264.9      |  1.1.10.1
+43  |  OP2   |         Workstation Space L05B         |         Request          |     264.9      |  1.1.9.1 
+43  |  OP2   |         Workstation Space L05B         |     Hold in Process      |     264.9      |  1.1.9.1 
+43  |  OP2   |             Soldering L05B             |         Release          |     268.5      |  1.1.9.1 
+43  |  OP2   |  Cobot (Sensitivity + Weld + Standby)  |         Request          |     268.5      |  1.1.8.1 
+43  |  OP2   |  Cobot (Sensitivity + Weld + Standby)  |         Release          |     268.5      |  1.1.8.1 
+42  |  OP1   |           Stick a Label L05B           |         Request          |     269.0      |  1.1.10.1
+42  |  OP1   |           Stick a Label L05B           |     Hold in Process      |     269.0      |  1.1.10.1
+42  |  OP1   |    Manual Component  Assembly L05B     |         Release          |     273.0      |  1.1.10.1
+42  |  OP1   |    Manual Component  Assembly L05B     |         Request          |     273.0      |  1.1.10.1
+43  |  OP2   |             Soldering L05B             |         Request          |     282.3      |  1.1.9.1 
+43  |  OP2   |             Soldering L05B             |         Release          |     282.3      |  1.1.9.1 
+42  |  OP1   |    Manual Component  Assembly L05B     |     Hold for Buffer      |     290.4      |  1.1.10.1
+42  |  OP1   |         Workstation Space L05B         |         Release          |     290.4      |  1.1.10.1
+42  |  OP1   |                  PCB                   |         Request          |     290.4      |  1.1.11.1
+42  |  OP1   |           Stick a Label L05B           |         Release          |     290.4      |  1.1.11.1
+43  |  OP2   |         Workstation Space L05B         |         Request          |     290.4      |  1.1.10.1
+43  |  OP2   |         Workstation Space L05B         |     Hold in Process      |     290.4      |  1.1.10.1
+43  |  OP2   |             Soldering L05B             |         Release          |     293.4      |  1.1.10.1
+43  |  OP2   |  Cobot (Sensitivity + Weld + Standby)  |         Request          |     293.7      |  1.1.9.1 
+43  |  OP2   |  Cobot (Sensitivity + Weld + Standby)  |         Release          |     293.7      |  1.1.9.1 
+42  |  OP1   |           Stick a Label L05B           |         Request          |     294.6      |  1.1.11.1
+42  |  OP1   |           Stick a Label L05B           |     Hold in Process      |     294.6      |  1.1.11.1
+42  |  OP1   |    Manual Component  Assembly L05B     |         Release          |     298.6      |  1.1.11.1
+42  |  OP1   |    Manual Component  Assembly L05B     |         Request          |     298.6      |  1.1.11.1
+43  |  OP2   |             Soldering L05B             |         Request          |     307.2      |  1.1.10.1
+43  |  OP2   |             Soldering L05B             |         Release          |     307.2      |  1.1.10.1
+43  |  OP2   |  Cobot (Sensitivity + Weld + Standby)  |         Request          |     319.1      |  1.1.10.1
+43  |  OP2   |  Cobot (Sensitivity + Weld + Standby)  |         Release          |     319.1      |  1.1.10.1
+42  |  OP1   |    Manual Component  Assembly L05B     |     Hold for Buffer      |     319.5      |  1.1.11.1
+42  |  OP1   |         Workstation Space L05B         |         Release          |     319.5      |  1.1.11.1
+42  |  OP1   |                  PCB                   |         Request          |     319.5      |  1.1.12.1
+42  |  OP1   |           Stick a Label L05B           |         Release          |     319.5      |  1.1.12.1
+43  |  OP2   |         Workstation Space L05B         |         Request          |     319.5      |  1.1.11.1
+43  |  OP2   |         Workstation Space L05B         |     Hold in Process      |     319.5      |  1.1.11.1
+43  |  OP2   |             Soldering L05B             |         Release          |     322.7      |  1.1.11.1
+42  |  OP1   |           Stick a Label L05B           |         Request          |     323.1      |  1.1.12.1
+42  |  OP1   |           Stick a Label L05B           |     Hold in Process      |     323.1      |  1.1.12.1
+42  |  OP1   |    Manual Component  Assembly L05B     |         Release          |     327.6      |  1.1.12.1
+42  |  OP1   |    Manual Component  Assembly L05B     |         Request          |     327.6      |  1.1.12.1
+43  |  OP2   |             Soldering L05B             |         Request          |     336.5      |  1.1.11.1
+43  |  OP2   |             Soldering L05B             |         Release          |     336.5      |  1.1.11.1
+42  |  OP1   |    Manual Component  Assembly L05B     |     Hold for Buffer      |     339.8      |  1.1.12.1
+42  |  OP1   |         Workstation Space L05B         |         Release          |     339.8      |  1.1.12.1
+42  |  OP1   |                  PCB                   |         Request          |     339.8      |  1.1.13.1
+42  |  OP1   |           Stick a Label L05B           |         Release          |     339.8      |  1.1.13.1
+43  |  OP2   |         Workstation Space L05B         |         Request          |     339.8      |  1.1.12.1
+43  |  OP2   |         Workstation Space L05B         |     Hold in Process      |     339.8      |  1.1.12.1
+43  |  OP2   |             Soldering L05B             |         Release          |     342.6      |  1.1.12.1
+42  |  OP1   |           Stick a Label L05B           |         Request          |     343.9      |  1.1.13.1
+42  |  OP1   |           Stick a Label L05B           |     Hold in Process      |     343.9      |  1.1.13.1
+42  |  OP1   |    Manual Component  Assembly L05B     |         Release          |     347.5      |  1.1.13.1
+42  |  OP1   |    Manual Component  Assembly L05B     |         Request          |     347.5      |  1.1.13.1
+43  |  OP2   |  Cobot (Sensitivity + Weld + Standby)  |         Request          |     348.0      |  1.1.11.1
+43  |  OP2   |  Cobot (Sensitivity + Weld + Standby)  |         Release          |     348.0      |  1.1.11.1
+43  |  OP2   |             Soldering L05B             |         Request          |     356.4      |  1.1.12.1
+43  |  OP2   |             Soldering L05B             |         Release          |     356.4      |  1.1.12.1
+42  |  OP1   |    Manual Component  Assembly L05B     |     Hold for Buffer      |     367.1      |  1.1.13.1
+42  |  OP1   |         Workstation Space L05B         |         Release          |     367.1      |  1.1.13.1
+42  |  OP1   |                  PCB                   |         Request          |     367.1      |  1.1.14.1
+42  |  OP1   |           Stick a Label L05B           |         Release          |     367.1      |  1.1.14.1
+43  |  OP2   |         Workstation Space L05B         |         Request          |     367.1      |  1.1.13.1
+43  |  OP2   |         Workstation Space L05B         |     Hold in Process      |     367.1      |  1.1.13.1
+43  |  OP2   |             Soldering L05B             |         Release          |     369.7      |  1.1.13.1
+43  |  OP2   |  Cobot (Sensitivity + Weld + Standby)  |         Request          |     369.7      |  1.1.12.1
+43  |  OP2   |  Cobot (Sensitivity + Weld + Standby)  |  Realease Conveyor Full  |     369.7      |  1.1.12.1
+42  |  OP1   |           Stick a Label L05B           |         Request          |     370.7      |  1.1.14.1
+42  |  OP1   |           Stick a Label L05B           |     Hold in Process      |     370.7      |  1.1.14.1
+42  |  OP1   |    Manual Component  Assembly L05B     |         Release          |     374.6      |  1.1.14.1
+42  |  OP1   |    Manual Component  Assembly L05B     |         Request          |     374.6      |  1.1.14.1
+43  |  OP2   |             Soldering L05B             |         Request          |     383.5      |  1.1.13.1
+43  |  OP2   |             Soldering L05B             |         Release          |     383.5      |  1.1.13.1
+42  |  OP1   |    Manual Component  Assembly L05B     |     Hold for Buffer      |     397.8      |  1.1.14.1
+42  |  OP1   |         Workstation Space L05B         |         Release          |     397.8      |  1.1.14.1
+42  |  OP1   |                  PCB                   |         Request          |     397.8      |  1.1.15.1
+42  |  OP1   |           Stick a Label L05B           |         Release          |     397.8      |  1.1.15.1
+43  |  OP2   |         Workstation Space L05B         |         Request          |     397.8      |  1.1.14.1
+43  |  OP2   |         Workstation Space L05B         |     Hold in Process      |     397.8      |  1.1.14.1
+43  |  OP2   |             Soldering L05B             |         Release          |     400.8      |  1.1.14.1
+42  |  OP1   |           Stick a Label L05B           |         Request          |     400.9      |  1.1.15.1
+42  |  OP1   |           Stick a Label L05B           |     Hold in Process      |     400.9      |  1.1.15.1
+42  |  OP1   |    Manual Component  Assembly L05B     |         Release          |     405.0      |  1.1.15.1
+42  |  OP1   |    Manual Component  Assembly L05B     |         Request          |     405.0      |  1.1.15.1
+43  |  OP2   |             Soldering L05B             |         Request          |     414.6      |  1.1.14.1
+43  |  OP2   |             Soldering L05B             |         Release          |     414.6      |  1.1.14.1
+42  |  OP1   |    Manual Component  Assembly L05B     |     Hold for Buffer      |     420.6      |  1.1.15.1
+42  |  OP1   |         Workstation Space L05B         |         Release          |     420.6      |  1.1.15.1
+42  |  OP1   |                  PCB                   |         Request          |     420.6      |  1.1.16.1
+42  |  OP1   |           Stick a Label L05B           |         Release          |     420.6      |  1.1.16.1
+43  |  OP2   |         Workstation Space L05B         |         Request          |     420.6      |  1.1.15.1
+43  |  OP2   |         Workstation Space L05B         |     Hold in Process      |     420.6      |  1.1.15.1
+43  |  OP2   |             Soldering L05B             |         Release          |     423.8      |  1.1.15.1
+42  |  OP1   |           Stick a Label L05B           |         Request          |     425.0      |  1.1.16.1
+42  |  OP1   |           Stick a Label L05B           |     Hold in Process      |     425.0      |  1.1.16.1
+42  |  OP1   |    Manual Component  Assembly L05B     |         Release          |     429.2      |  1.1.16.1
+42  |  OP1   |    Manual Component  Assembly L05B     |         Request          |     429.2      |  1.1.16.1
+43  |  OP2   |             Soldering L05B             |         Request          |     437.6      |  1.1.15.1
+43  |  OP2   |             Soldering L05B             |         Release          |     437.6      |  1.1.15.1
+42  |  OP1   |    Manual Component  Assembly L05B     |     Hold for Buffer      |     447.2      |  1.1.16.1
+42  |  OP1   |         Workstation Space L05B         |         Release          |     447.2      |  1.1.16.1
+42  |  OP1   |                  PCB                   |         Request          |     447.2      |  1.1.17.1
+42  |  OP1   |           Stick a Label L05B           |         Release          |     447.2      |  1.1.17.1
+43  |  OP2   |         Workstation Space L05B         |         Request          |     447.2      |  1.1.16.1
+43  |  OP2   |         Workstation Space L05B         |     Hold in Process      |     447.2      |  1.1.16.1
+43  |  OP2   |             Soldering L05B             |         Release          |     450.0      |  1.1.16.1
+42  |  OP1   |           Stick a Label L05B           |         Request          |     450.9      |  1.1.17.1
+42  |  OP1   |           Stick a Label L05B           |     Hold in Process      |     450.9      |  1.1.17.1
+42  |  OP1   |    Manual Component  Assembly L05B     |         Release          |     455.4      |  1.1.17.1
+42  |  OP1   |    Manual Component  Assembly L05B     |         Request          |     455.4      |  1.1.17.1
+43  |  OP2   |             Soldering L05B             |         Request          |     463.8      |  1.1.16.1
+43  |  OP2   |             Soldering L05B             |         Release          |     463.8      |  1.1.16.1
+42  |  OP1   |    Manual Component  Assembly L05B     |     Hold for Buffer      |     481.3      |  1.1.17.1
+42  |  OP1   |         Workstation Space L05B         |         Release          |     481.3      |  1.1.17.1
+42  |  OP1   |                  PCB                   |         Request          |     481.3      |  1.1.18.1
+42  |  OP1   |           Stick a Label L05B           |         Release          |     481.3      |  1.1.18.1
+43  |  OP2   |         Workstation Space L05B         |         Request          |     481.3      |  1.1.17.1
+43  |  OP2   |         Workstation Space L05B         |     Hold in Process      |     481.3      |  1.1.17.1
+43  |  OP2   |             Soldering L05B             |         Release          |     484.2      |  1.1.17.1
+42  |  OP1   |           Stick a Label L05B           |         Request          |     485.3      |  1.1.18.1
+42  |  OP1   |           Stick a Label L05B           |     Hold in Process      |     485.3      |  1.1.18.1
+42  |  OP1   |    Manual Component  Assembly L05B     |         Release          |     489.7      |  1.1.18.1
+42  |  OP1   |    Manual Component  Assembly L05B     |         Request          |     489.7      |  1.1.18.1
+43  |  OP2   |             Soldering L05B             |         Request          |     498.0      |  1.1.17.1
+43  |  OP2   |             Soldering L05B             |  Realease Conveyor Full  |     498.0      |  1.1.17.1
+42  |  OP1   |    Manual Component  Assembly L05B     |     Hold for Buffer      |     524.1      |  1.1.18.1
+42  |  OP1   |         Workstation Space L05B         |         Release          |     524.1      |  1.1.18.1
+42  |  OP1   |                  PCB                   |         Request          |     524.1      |  1.1.19.1
+42  |  OP1   |           Stick a Label L05B           |         Release          |     524.1      |  1.1.19.1
+43  |  OP2   |         Workstation Space L05B         |         Request          |     524.1      |  1.1.18.1
+43  |  OP2   |         Workstation Space L05B         |     Hold in Process      |     524.1      |  1.1.18.1
+43  |  OP2   |             Soldering L05B             |         Release          |     527.0      |  1.1.18.1
+42  |  OP1   |           Stick a Label L05B           |         Request          |     528.0      |  1.1.19.1
+42  |  OP1   |           Stick a Label L05B           |     Hold in Process      |     528.0      |  1.1.19.1
+42  |  OP1   |    Manual Component  Assembly L05B     |         Release          |     531.6      |  1.1.19.1
+42  |  OP1   |    Manual Component  Assembly L05B     |         Request          |     531.6      |  1.1.19.1
+43  |  OP2   |             Soldering L05B             |         Request          |     540.8      |  1.1.18.1
+43  |  OP2   |             Soldering L05B             |  Realease Conveyor Full  |     540.8      |  1.1.18.1
+42  |  OP1   |    Manual Component  Assembly L05B     |     Hold for Buffer      |     550.9      |  1.1.19.1
+42  |  OP1   |         Workstation Space L05B         |         Release          |     550.9      |  1.1.19.1
+42  |  OP1   |                  PCB                   |         Request          |     550.9      |  1.1.20.1
+42  |  OP1   |           Stick a Label L05B           |         Release          |     550.9      |  1.1.20.1
+42  |  OP1   |           Stick a Label L05B           |         Request          |     555.0      |  1.1.20.1
+42  |  OP1   |           Stick a Label L05B           |     Hold in Process      |     555.0      |  1.1.20.1
+42  |  OP1   |    Manual Component  Assembly L05B     |         Release          |     558.9      |  1.1.20.1
+42  |  OP1   |    Manual Component  Assembly L05B     |         Request          |     558.9      |  1.1.20.1
+42  |  OP1   |    Manual Component  Assembly L05B     |     Hold for Buffer      |     579.2      |  1.1.20.1
+42  |  OP1   |         Workstation Space L05B         |         Release          |     579.2      |  1.1.20.1
+42  |  OP1   |                  PCB                   |         Request          |     579.2      |  1.1.21.1
+42  |  OP1   |           Stick a Label L05B           |         Release          |     579.2      |  1.1.21.1
+42  |  OP1   |           Stick a Label L05B           |         Request          |     583.3      |  1.1.21.1
+42  |  OP1   |           Stick a Label L05B           |     Hold in Process      |     583.3      |  1.1.21.1
+42  |  OP1   |    Manual Component  Assembly L05B     |         Release          |     587.2      |  1.1.21.1
+42  |  OP1   |    Manual Component  Assembly L05B     |         Request          |     587.2      |  1.1.21.1
+42  |  OP1   |    Manual Component  Assembly L05B     |     Hold for Buffer      |     607.4      |  1.1.21.1
+42  |  OP1   |         Workstation Space L05B         |         Release          |     607.4      |  1.1.21.1
+42  |  OP1   |                  PCB                   |         Request          |     607.4      |  1.1.22.1
+42  |  OP1   |           Stick a Label L05B           |         Release          |     607.4      |  1.1.22.1
+42  |  OP1   |           Stick a Label L05B           |         Request          |     610.8      |  1.1.22.1
+42  |  OP1   |           Stick a Label L05B           |     Hold in Process      |     610.8      |  1.1.22.1
+42  |  OP1   |    Manual Component  Assembly L05B     |         Release          |     614.1      |  1.1.22.1
+42  |  OP1   |    Manual Component  Assembly L05B     |         Request          |     614.1      |  1.1.22.1
+42  |  OP1   |    Manual Component  Assembly L05B     |     Hold for Buffer      |     634.8      |  1.1.22.1
+42  |  OP1   |         Workstation Space L05B         |         Release          |     634.8      |  1.1.22.1
+42  |  OP1   |                  PCB                   |         Request          |     634.8      |  1.1.23.1
+42  |  OP1   |           Stick a Label L05B           |         Release          |     634.8      |  1.1.23.1
+42  |  OP1   |           Stick a Label L05B           |         Request          |     639.1      |  1.1.23.1
+42  |  OP1   |           Stick a Label L05B           |     Hold in Process      |     639.1      |  1.1.23.1
+42  |  OP1   |    Manual Component  Assembly L05B     |         Release          |     642.8      |  1.1.23.1
+42  |  OP1   |    Manual Component  Assembly L05B     |         Request          |     642.8      |  1.1.23.1
+42  |  OP1   |    Manual Component  Assembly L05B     |     Hold for Buffer      |     663.8      |  1.1.23.1
+42  |  OP1   |         Workstation Space L05B         |         Release          |     663.8      |  1.1.23.1
+42  |  OP1   |                  PCB                   |         Request          |     663.8      |  1.1.24.1
+42  |  OP1   |           Stick a Label L05B           |         Release          |     663.8      |  1.1.24.1
+42  |  OP1   |           Stick a Label L05B           |         Request          |     667.5      |  1.1.24.1
+42  |  OP1   |           Stick a Label L05B           |     Hold in Process      |     667.5      |  1.1.24.1
+42  |  OP1   |    Manual Component  Assembly L05B     |         Release          |     670.5      |  1.1.24.1
+42  |  OP1   |    Manual Component  Assembly L05B     |         Request          |     670.5      |  1.1.24.1
+42  |  OP1   |    Manual Component  Assembly L05B     |     Hold for Buffer      |     687.5      |  1.1.24.1
+42  |  OP1   |         Workstation Space L05B         |         Release          |     687.5      |  1.1.24.1
+42  |  OP1   |                  PCB                   |         Request          |     687.5      |  1.1.25.1
+42  |  OP1   |           Stick a Label L05B           |         Release          |     687.5      |  1.1.25.1
+42  |  OP1   |           Stick a Label L05B           |         Request          |     690.7      |  1.1.25.1
+42  |  OP1   |           Stick a Label L05B           |     Hold in Process      |     690.7      |  1.1.25.1
+42  |  OP1   |    Manual Component  Assembly L05B     |         Release          |     695.1      |  1.1.25.1
+42  |  OP1   |    Manual Component  Assembly L05B     |         Request          |     695.1      |  1.1.25.1
+42  |  OP1   |    Manual Component  Assembly L05B     |     Hold for Buffer      |     720.0      |  1.1.25.1
+42  |  OP1   |         Workstation Space L05B         |         Release          |     720.0      |  1.1.25.1
+42  |  OP1   |                  PCB                   |         Request          |     720.0      |  1.1.26.1
+42  |  OP1   |           Stick a Label L05B           |         Release          |     720.0      |  1.1.26.1
+42  |  OP1   |           Stick a Label L05B           |         Request          |     723.8      |  1.1.26.1
+42  |  OP1   |           Stick a Label L05B           |     Hold in Process      |     723.8      |  1.1.26.1
+42  |  OP1   |    Manual Component  Assembly L05B     |         Release          |     727.5      |  1.1.26.1
+42  |  OP1   |    Manual Component  Assembly L05B     |         Request          |     727.5      |  1.1.26.1
+42  |  OP1   |    Manual Component  Assembly L05B     |     Hold for Buffer      |     744.3      |  1.1.26.1
+42  |  OP1   |         Workstation Space L05B         |         Release          |     744.3      |  1.1.26.1
+42  |  OP1   |                  PCB                   |         Request          |     744.3      |  1.1.27.1
+42  |  OP1   |           Stick a Label L05B           |         Release          |     744.3      |  1.1.27.1
+42  |  OP1   |           Stick a Label L05B           |         Request          |     748.3      |  1.1.27.1
+42  |  OP1   |           Stick a Label L05B           |     Hold in Process      |     748.3      |  1.1.27.1
+42  |  OP1   |    Manual Component  Assembly L05B     |         Release          |     751.7      |  1.1.27.1
+42  |  OP1   |    Manual Component  Assembly L05B     |         Request          |     751.7      |  1.1.27.1
+42  |  OP1   |    Manual Component  Assembly L05B     |     Hold for Buffer      |     771.7      |  1.1.27.1
+42  |  OP1   |         Workstation Space L05B         |         Release          |     771.7      |  1.1.27.1
+42  |  OP1   |                  PCB                   |         Request          |     771.7      |  1.1.28.1
+42  |  OP1   |           Stick a Label L05B           |         Release          |     771.7      |  1.1.28.1
+42  |  OP1   |           Stick a Label L05B           |         Request          |     775.3      |  1.1.28.1
+42  |  OP1   |           Stick a Label L05B           |     Hold in Process      |     775.3      |  1.1.28.1
+42  |  OP1   |    Manual Component  Assembly L05B     |         Release          |     779.6      |  1.1.28.1
+42  |  OP1   |    Manual Component  Assembly L05B     |         Request          |     779.6      |  1.1.28.1
+42  |  OP1   |    Manual Component  Assembly L05B     |     Hold for Buffer      |     804.0      |  1.1.28.1
+42  |  OP1   |         Workstation Space L05B         |         Release          |     804.0      |  1.1.28.1
+42  |  OP1   |                  PCB                   |         Request          |     804.0      |  1.1.29.1
+42  |  OP1   |           Stick a Label L05B           |         Release          |     804.0      |  1.1.29.1
+42  |  OP1   |           Stick a Label L05B           |         Request          |     808.3      |  1.1.29.1
+42  |  OP1   |           Stick a Label L05B           |     Hold in Process      |     808.3      |  1.1.29.1
+42  |  OP1   |    Manual Component  Assembly L05B     |         Release          |     811.8      |  1.1.29.1
+42  |  OP1   |    Manual Component  Assembly L05B     |         Request          |     811.8      |  1.1.29.1
+42  |  OP1   |    Manual Component  Assembly L05B     |         Release          |     835.4      |  1.1.29.1
+42  |  OP1   |                  PCB                   |         Request          |     835.4      |  1.1.30.1
+42  |  OP1   |           Stick a Label L05B           |         Release          |     835.4      |  1.1.30.1
+42  |  OP1   |           Stick a Label L05B           |         Request          |     839.4      |  1.1.30.1
+42  |  OP1   |           Stick a Label L05B           |  Release b/NotTriggered  |     839.4      |  1.1.30.1

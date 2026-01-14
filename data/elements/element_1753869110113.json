@@ -1,0 +1,18 @@
+{
+    "name": "Manual Component  Assembly L05B",
+    "element_class": "Process",
+    "image_filename": "machine2.png",
+    "io": "1|1",
+    "operation_mode": "manual",
+    "operator_time": 0,
+    "process_time_mu": 21.7,
+    "process_time_sigma": 5.2,
+    "loading_time_mu": 4.0,
+    "loading_time_sigma": 0.39,
+    "error_rate": 0.0,
+    "mtbf": 0,
+    "mttr": 0,
+    "mtbm": 0,
+    "tslm": 0,
+    "mtm": 0
+}
